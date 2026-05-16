@@ -1,0 +1,31 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+/* Modo oscuro */
+.oscuro{
+    background-color: black;
+    color: white;
+}
+
+/* Imagen zoom */
+.zoom{
+    width: 300px;
+    transition: transform 0.3s;
+}
+
+.zoom:hover{
+    transform: scale(1.1);
+}
+
+/* Botones */
+button{
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
